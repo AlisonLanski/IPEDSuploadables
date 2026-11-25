@@ -1,5 +1,5 @@
 ## Update notes
-Code changes to match reporting requirements and support user experience
+Documentation changes for current reporting cycle
   
   
 ## R CMD check results
@@ -12,6 +12,8 @@ CMD checks conducted on
 * Ubuntu (current release)
 * Ubuntu (previous release)
 * Windows (development) via win-builder.r-project.org  
+
+Not checked due to server outage
 * MacOS (development) via mac.r-project.org/macbuilder
 
     
