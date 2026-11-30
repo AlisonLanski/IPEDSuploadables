@@ -13,7 +13,7 @@ CMD checks conducted on
 * Ubuntu (previous release)
 * Windows (development) via win-builder.r-project.org  
 
-Not checked due to server outage
+Not tested due to extended server outage
 * MacOS (development) via mac.r-project.org/macbuilder
 
     
