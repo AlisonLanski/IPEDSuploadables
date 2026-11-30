@@ -15,12 +15,11 @@ If clear, then:
 2) Increment version
 3) Update NEWS.md
 4) Run devtools::spell_check()
-5) Run local devtools::check and pkgdown::build_site
-NOTE:  for pkgdown to pick up updated specs data, the package needs to be locally installed because of the library() call. 
-       to do a local install, run devtools::install() from the package project.  To get back to the CRAN version, install again normally.
-6) Run a manual check devtools::check_win_devel()
-7) Run a manual check devtools::check_mac_release()
-8) Push commits
+5) Run local devtools::check()
+6) Install locally using devtools::install() from the project, then pkgdown::build_site()
+NOTE:  for pkgdown to pick up updated specs data, the package needs to be locally installed because of the library() call in the vignettes.
+       To get back to the CRAN version if necessary, install again normally with install.packages()
+7) Push commits to get GitHub checks to run (win_devel, mac_release)
 
 ##########
 Master & Release
@@ -34,7 +33,7 @@ For CRAN release
 A) Rerun check_win_devel(), check_mac_release(), rhub run
 B) Based on check results, update cran-comments.md
 C) Push any final commits
-D) Run devtools::release()
+D) Run usethis::use_release_issue()
 E) After CRAN approval, add a tag to GitHub and release notes, wait for site to update
 
 If just doing a github release
